@@ -34,7 +34,24 @@ The source code is in the [src](./src) directory. Three packages were generated:
 - **GrArc** — A weighted, directed arc (edge) connecting two nodes.
 - **GrGraph** — A directed weighted graph with Dijkstra's shortest-path algorithm.
 
-### Example
+## Try It in Pharo
+
+If you would like to try the generated source code in a live Pharo environment, you can load the `GraphGear` project using Metacello:
+
+```smalltalk
+Metacello new
+  baseline: 'GraphGear';
+  repository: 'github://mumez/smalltalk-dev-plugin-graph-example:main/src';
+  load.
+```
+
+Once loaded, verify that all tests pass:
+
+```smalltalk
+GrGraphTest suite run. "print it"
+```
+
+Here is a usage example — building a graph and finding the shortest path with Dijkstra's algorithm:
 
 ```smalltalk
 graph := GrGraph new.
@@ -47,8 +64,8 @@ graph addArcFrom: 'A' to: 'C' score: 4.
 graph addArcFrom: 'B' to: 'D' score: 3.
 graph addArcFrom: 'C' to: 'D' score: 1.
 
-graph shortestDistanceFrom: 'A' to: 'D'.                    "=> 4"
-(graph shortestPathFrom: 'A' to: 'D') collect: #name.       "=> #('A' 'B' 'D')"
+graph shortestDistanceFrom: 'A' to: 'D'.              "=> 4"
+(graph shortestPathFrom: 'A' to: 'D') collect: #name. "=> #('A' 'B' 'D')"
 ```
 
 ```
@@ -61,3 +78,5 @@ graph shortestDistanceFrom: 'A' to: 'D'.                    "=> 4"
   Shortest path A to D: A -> B -> D (cost 4)
   Not: A -> C -> D (cost 5)
 ```
+
+You can browse the `GrNode`, `GrArc`, and `GrGraph` classes in the System Browser. You will notice that CRC-style class comments were also generated along with the source code.
