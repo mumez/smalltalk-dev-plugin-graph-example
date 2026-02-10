@@ -6,7 +6,7 @@ This is a slightly more advanced example. From a single prompt with basic class 
 
 You can watch the actual development process in the video below.
 
-[![Watch the video](https://img.youtube.com/vi/MpWw6nuDxcA/maxresdefault.jpg)](https://youtu.be/MpWw6nuDxcA)
+[![Watch the video](https://img.youtube.com/vi/MpWw6nuDxcA/0.jpg)](https://youtu.be/MpWw6nuDxcA)
 
 ## Prompt
 
