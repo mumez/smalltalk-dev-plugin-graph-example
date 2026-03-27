@@ -10,10 +10,10 @@ You can watch the actual development process in the video below.
 
 ## Prompt
 
-The following prompt was given to `/st:buddy`:
+The following prompt was given to `/st-buddy`:
 
 ```
-/st:buddy I want to create GrNode and GrArc to represent directed graphs
+/st-buddy I want to create GrNode and GrArc to represent directed graphs
 and solve shortest path problems. Nodes have a name, arcs have a score.
 Let's start this as a GraphGear project.
 ```
